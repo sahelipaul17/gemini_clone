@@ -1,0 +1,28 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+  "rootDir": "./src",
+  "outDir": "./dist",
+
+  "module": "NodeNext",
+  "moduleResolution": "NodeNext",
+  "target": "ES2020",
+  "verbatimModuleSyntax": true,
+  "esModuleInterop": true,
+  "strict": true,
+
+  "sourceMap": true,
+  "declaration": true,
+  "declarationMap": true,
+
+  "noUncheckedIndexedAccess": true,
+  "exactOptionalPropertyTypes": true,
+
+  "jsx": "react-jsx",
+  "isolatedModules": true,
+  "noUncheckedSideEffectImports": true,
+  "moduleDetection": "force",
+  "skipLibCheck": true
+}
+
+}
